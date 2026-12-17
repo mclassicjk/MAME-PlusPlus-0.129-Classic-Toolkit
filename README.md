@@ -36,5 +36,9 @@ To bypass these GUI conflicts without bloating the emulator or sacrificing compa
 
 ## Two Ways to Get Started
 
-* **Standalone Toolkit:** Download the tools separately from the **Releases** section and drop them straight into your existing **MAME++ 0.129** directory.
-* **Complete Customized Mortal Kombat Package:** Download the full pre-configured **MAME++ 0.129** build that I have personally tuned and bundled with all utilities ready to play out of the box.
+* **1. Standalone Toolkit (Utilities Only):**
+  Download the zero-dependency tools archive directly from the **[Releases Page](https://github.com)** and drop your preferred builds (`V1 Compact` or `V2 Instant-Start` for `Windows XP–11` or `Windows 7–11`) straight into your existing **MAME++ 0.129** directory.
+
+* **2. Complete Pre-Configured Mortal Kombat Arcade Package (1.8 GB):**
+  Download the full pre-configured **MAME++ 0.129** collection—personally tuned and bundled with all four utilities, Kaillera netplay tools, and an extensive categorized Mortal Kombat arcade ROM archive ready to play out of the box:
+  **[Download Complete MAME++ 0.129 Mortal Kombat Arcade Package (`MORTAL KOMBAT ARKADE.7z`)](https://archive.org/download/mame-0.129-classic-toolkit/MORTAL%20KOMBAT%20ARKADE.7z)** *(or view the **[Internet Archive Project Page](https://archive.org)**)*
