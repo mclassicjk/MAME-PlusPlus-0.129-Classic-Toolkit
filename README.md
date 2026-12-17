@@ -19,6 +19,21 @@ To bypass these GUI conflicts without bloating the emulator or sacrificing compa
 * **Kaillera Server Manager:** Bypasses bugs and connection hassles in the graphical Kaillera window with a fast, reliable launcher and configuration manager for online netplay.
 * **Palette Setting:** Prevents emulator crashes caused by the buggy GUI palette menu by providing direct, safe access to authentic arcade color palette adjustments across Windows XP through Windows 11.
 
+## Screenshots
+
+### Arcade Replay Manager (`1.0` & `1.1`)
+![Arcade Replay Manager 1.0](ARM_1.0.jpg)
+![Arcade Replay Manager 1.1](ARM_1.1.jpg)
+
+### ROM Manager
+![ROM Manager](RM.jpg)
+
+### Kaillera Server Manager
+![Kaillera Server Manager](KSM.jpg)
+
+### Palette Setting
+![Palette Setting](PS.jpg)
+
 ## Two Ways to Get Started
 
 * **Standalone Toolkit:** Download the tools separately from the **Releases** section and drop them straight into your existing **MAME++ 0.129** directory.
