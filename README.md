@@ -41,4 +41,4 @@ To bypass these GUI conflicts without bloating the emulator or sacrificing compa
 
 * **2. Complete Pre-Configured Mortal Kombat Arcade Package (1.8 GB):**
   Download the full pre-configured **MAME++ 0.129** collection—personally tuned and bundled with all four utilities, Kaillera netplay tools, and an extensive categorized Mortal Kombat arcade ROM archive ready to play out of the box:
-  **[Download Complete MAME++ 0.129 Mortal Kombat Arcade Package (`MORTAL KOMBAT ARKADE.7z`)](https://archive.org/download/mame-0.129-classic-toolkit/MORTAL%20KOMBAT%20ARKADE.7z)** *(or view the **[Internet Archive Project Page](https://archive.org)**)*
+  **[Download Complete MAME++ 0.129 Mortal Kombat Arcade Package (`MORTAL KOMBAT ARKADE.7z`)](https://archive.org/download/mame-0.129-classic-toolkit/MORTAL%20KOMBAT%20ARKADE.7z)** *(or view the **[Internet Archive Project Page]([https://archive.org](https://archive.org/details/mame-0.129-classic-toolkit))**)*
