@@ -38,6 +38,7 @@ To bypass these GUI conflicts without bloating the emulator or sacrificing compa
 
 * **1. Standalone Toolkit (Utilities Only):**
   Download the zero-dependency tools archive directly from the
+  
   **[Releases Page](../../releases)** and drop your preferred builds (`V1 Compact` or `V2 Instant-Start` for `Windows XP–11` or `Windows 7–11`) straight into your existing **MAME++ 0.129** directory.
 
 * **2. Complete Pre-Configured Mortal Kombat Arcade Package (1.8 GB):**
