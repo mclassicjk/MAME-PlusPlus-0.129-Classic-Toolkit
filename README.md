@@ -22,17 +22,17 @@ To bypass these GUI conflicts without bloating the emulator or sacrificing compa
 ## Screenshots
 
 ### Arcade Replay Manager (`1.0` & `1.1`)
-![Arcade Replay Manager 1.0](ARM_1.0.jpg)
-![Arcade Replay Manager 1.1](ARM_1.1.jpg)
+![Arcade Replay Manager 1.0](Arkade_Replay_Manager_1.0.jpg)
+![Arcade Replay Manager 1.1](Arkade_Replay_Manager_1.1.jpg)
 
 ### ROM Manager
-![ROM Manager](RM.jpg)
+![ROM Manager](ROM_Manager.jpg)
 
 ### Kaillera Server Manager
-![Kaillera Server Manager](KSM.jpg)
+![Kaillera Server Manager](Kaillera_Server_Manager.jpg)
 
 ### Palette Setting
-![Palette Setting](PS.jpg)
+![Palette Setting](Palette_Studio.jpg)
 
 ## Two Ways to Get Started
 
